@@ -4,24 +4,11 @@
 
   <h3>Data Scientist | Ecólogo — Uso datos para encontrar patrones y hacer predicciones</h3>
 
-  <!-- Insignias (Badges) de contacto con espacio entre ellas -->
   <p>
-    <a href="https://github.com" target="_blank">
-      <img src="https://shields.io" alt="GitHub Portfolio" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="https://linkedin.com" target="_blank">
-      <img src="https://shields.io" alt="LinkedIn" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="mailto:rclavijo@gmail.com">
-      <img src="https://shields.io" alt="Email" />
-    </a>
+    📧 rclavijo@gmail.com &nbsp;|&nbsp; 💼 LinkedIn: <a href="https://linkedin.com" target="_blank">www.linkedin.com/in/ricardo-c-06983915</a>
   </p>
 
-  
 </div>
-
 
 ---
 
@@ -35,49 +22,24 @@ Cuento con sólida experiencia en **gestión ambiental, aseguramiento de calidad
 * 📊 **Ciencia de Datos y Estadística:** Análisis exploratorio (EDA), limpieza de datos complejos, pruebas de hipótesis y visualización.
 * 🤖 **Machine Learning Predictivo:** Desarrollo y validación de modelos supervisados, series de tiempo y redes neuronales para optimización de procesos industriales y de negocio.
 
-<br/>
+---
 
 ### 🛠️ Stack Tecnológico
 
-**Lenguajes y Bases de Datos**
-<p align="left">
-  <img src="https://skillicons.dev" alt="Lenguajes y BD" />
-</p>
+* **Lenguajes y Bases de Datos:** Python, R, SQL, Git
+* **Ciencia de Datos y Estadística:** Pandas, NumPy, SciPy, Statsmodels
+* **Machine Learning y Deep Learning:** Scikit-Learn, CatBoost, LightGBM, Pmdarima
+* **Visualización y Entornos:** Matplotlib, Seaborn, Jupyter Notebook
 
-**Librerías de Ciencia de Datos y Machine Learning (Python)**
-<p align="left">
-  <img src="https://shields.io" alt="Pandas" />
-  <img src="https://shields.io" alt="NumPy" />
-  <img src="https://shields.io" alt="Scikit-Learn" />
-  <img src="https://shields.io" alt="CatBoost" />
-  <img src="https://shields.io" alt="LightGBM" />
-  <img src="https://shields.io" alt="Statsmodels" />
-  <img src="https://shields.io" alt="SciPy" />
-  <img src="https://shields.io" alt="Matplotlib" />
-  <img src="https://shields.io" alt="Seaborn" />
-  <img src="https://shields.io" alt="Jupyter" />
-</p>
-
-<br/>
+---
 
 ### 🚀 Proyectos Destacados
 
 <table>
   <tr>
-    <th align="center" width="33%">Zyfra Gold Recovery</th>
-    <th align="center" width="33%">Sweet Lift Taxi Forecasting</th>
-    <th align="center" width="33%">Telecom Churn Prediction</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://placehold.co" alt="Zyfra Gold Recovery" width="100%" />
-    </td>
-    <td align="center">
-      <img src="https://placehold.co" alt="Sweet Lift Taxi Forecasting" width="100%" />
-    </td>
-    <td align="center">
-      <img src="https://placehold.co" alt="Telecom Churn Prediction" width="100%" />
-    </td>
+    <th align="center" width="33%">⛏️ Zyfra Gold Recovery</th>
+    <th align="center" width="33%">🚕 Sweet Lift Taxi Forecasting</th>
+    <th align="center" width="33%">📉 Telecom Churn Prediction</th>
   </tr>
   <tr>
     <td align="center">
@@ -92,13 +54,13 @@ Cuento con sólida experiencia en **gestión ambiental, aseguramiento de calidad
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com">Ver en GitHub</a>
+      <a href="https://github.com/RClavijoE/zyfra_gold_recovery">Ver en GitHub</a>
     </td>
     <td align="center">
-      <a href="https://github.com">Ver en GitHub</a>
+      <a href="https://github.com/RClavijoE/sweet_lift_taxi_forecasting">Ver en GitHub</a>
     </td>
     <td align="center">
-      <a href="https://github.com">Ver en GitHub</a>
+      <a href="https://github.com/RClavijoE/telecom_churn_prediction">Ver en GitHub</a>
     </td>
   </tr>
 </table>
